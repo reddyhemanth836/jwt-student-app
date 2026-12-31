@@ -4,7 +4,7 @@ import "./App.css";
  
 //const API = "http://localhost:5000/api";
 // const API = "http://localhost:5000/api";
-const API = "https://onrender.com";
+const API = "https://jwt-student-app-k5dt.onrender.com/api";
 
  
 function App() {
